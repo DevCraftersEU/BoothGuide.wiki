@@ -1,4 +1,4 @@
-# BoothGuide wiki!
+# BoothGuide Wiki!
 The most important points are summarised in the project's Readme. Additional information can be found below.
 
 ## Screenshots
