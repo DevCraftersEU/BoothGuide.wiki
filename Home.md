@@ -4,5 +4,5 @@ The most important points are summarised in the project's Readme. Additional inf
 ## Screenshots
 See [screenshot](Screenshots)
 
-## Individual Contributor License Agreement (ICLA)
+## Individual Contributor License Agreement
 The Individual CLA can be downloaded [here](https://github.com/user-attachments/files/18678584/Individual.CLA.pdf)
